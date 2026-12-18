@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Students Management System</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #edf3ff;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    background: #234e70;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+nav {
+    background: #dceaff;
+    padding: 18px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+nav a {
+    color: #234e70;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #7555b7;
+}
+
+h2 {
+    text-align: center;
+    color: #234e70;
+    margin-top: 35px;
+}
+
+form {
+    background: white;
+    width: 420px;
+    max-width: 90%;
+    box-sizing: border-box;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #cbd5e1;
+}
+
+label {
+    display: block;
+    color: #234e70;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #c5d5e8;
+    border-radius: 7px;
+}
+
+button {
+    background: #234e70;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    width: 100%;
+    margin-top: 20px;
+    font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Students Management System</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html">Add Student</a>
+<a href="view_students.php">View Students</a>
+<a href="about.html">About</a>
+</nav>
+
+<h2>Add New Student</h2>
+
+<form action="add_student.php" method="POST">
+
+<label>Student Name:</label>
+<input type="text" name="name" placeholder="Enter Student Name" required>
+
+<label>Roll Number:</label>
+<input type="text" name="roll" placeholder="Enter Roll Number" required>
+
+<label>Email:</label>
+<input type="email" name="email" placeholder="Enter Email" required>
+
+<label>Mobile Number:</label>
+<input type="text" name="mobile" placeholder="Enter Mobile Number" required>
+
+<label>Course:</label>
+<input type="text" name="course" placeholder="Enter Course" required>
+
+<button type="submit">Add Student</button>
+
+</form>
+
+</body>
+</html>
