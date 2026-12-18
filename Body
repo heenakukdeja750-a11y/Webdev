@@ -1,0 +1,6 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #b9d9f5, #dceaff, #c5d5f5);
+    margin: 0;
+    padding: 25px;
+}
