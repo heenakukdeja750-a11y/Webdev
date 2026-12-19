@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Services - Beauty & Glow</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #faf7ff;
+            color: #38234b;
+        }
+
+        header {
+            background: #4b2468;
+            color: white;
+            padding: 25px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #4b2468;
+            margin-top: 45px;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 230px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #ddd;
+        }
+
+        .card h2 {
+            color: #6b3b87;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #4b2468;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Beauty & Glow</h2>
+    <nav>
+        <a href="index.php">Home</a>
+        <a href="services.php">Services</a>
+        <a href="packages.php">Packages</a>
+        <a href="gallery.php">Gallery</a>
+        <a href="contact.php">Contact</a>
+    </nav>
+</header>
+
+<h1>Our Beauty Services</h1>
+
+<div class="services">
+
+    <div class="card">
+        <h2>Facial</h2>
+        <p>Relaxing facial treatment for glowing skin.</p>
+        <h3>₹799</h3>
+    </div>
+
+    <div class="card">
+        <h2>Hair Spa</h2>
+        <p>Nourishing treatment for healthy hair.</p>
+        <h3>₹999</h3>
+    </div>
+
+    <div class="card">
+        <h2>Makeup</h2>
+        <p>Professional makeup for special occasions.</p>
+        <h3>₹1499</h3>
+    </div>
+
+    <div class="card">
+        <h2>Nail Art</h2>
+        <p>Beautiful nail art and nail care.</p>
+        <h3>₹499</h3>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Beauty & Glow Salon
+</footer>
+
+</body>
+</html>
