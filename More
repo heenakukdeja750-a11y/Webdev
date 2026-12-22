@@ -1,0 +1,23 @@
+<div class="card">
+<h2>Hair Styling</h2>
+<p>Beautiful hairstyles for every occasion.</p>
+<p>Price: ₹500</p>
+</div>
+
+<div class="card">
+<h2>Hair Coloring</h2>
+<p>Give your hair a beautiful new look.</p>
+<p>Price: ₹1200</p>
+</div>
+
+<div class="card">
+<h2>Manicure & Pedicure</h2>
+<p>Complete hand and foot care.</p>
+<p>Price: ₹700</p>
+</div>
+
+<div class="card">
+<h2>Eyebrow & Threading</h2>
+<p>Perfect beauty and shaping.</p>
+<p>Price: ₹100</p>
+</div>
