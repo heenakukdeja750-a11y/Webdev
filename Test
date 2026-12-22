@@ -1,0 +1,5 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url('images/salon.jpg') center center / cover fixed no-repeat;
+    color: #38234b;
+}
