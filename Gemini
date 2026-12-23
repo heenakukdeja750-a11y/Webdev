@@ -1,0 +1,8 @@
+.price {
+  display: inline-block;
+  background-color: #6a1b9a; /* purple background */
+  color: #ffffff;            /* readable white text */
+  padding: 4px 12px;
+  border-radius: 999px;      /* pill badge look */
+  font-weight: 600;
+}
