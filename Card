@@ -1,0 +1,12 @@
+.service-card {
+  background-color: #6a1b9a; /* ya #5b2c83 / #7b1fa2 */
+  color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.service-card h3,
+.service-card p,
+.service-card .price {
+  color: #ffffff;
+}
