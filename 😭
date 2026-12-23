@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eee1f8;
+    color: #392047;
+}
+
+header {
+    background: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px #cbb5dc;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #572176;
+}
+
+.logo span {
+    color: #ae70c6;
+}
+
+.book {
+    background: #67268b;
+    color: white;
+    padding: 14px 24px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 15px;
+    background: linear-gradient(120deg,#d8b9ed,#f3e5fb,#d9c0ec);
+}
+
+.hero h1 {
+    font-size: 43px;
+    color: #572176;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #684b78;
+}
+
+.container {
+    padding: 50px 6%;
+    background: linear-gradient(135deg,#eadcf5,#f7effc,#e4d0f0);
+}
+
+.container h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #572176;
+    margin-bottom: 40px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border: 2px solid #c69cdd;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 7px 20px rgba(91,37,122,0.17);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px #b58bc9;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.details {
+    padding: 22px 15px;
+    text-align: center;
+}
+
+.details h3 {
+    color: #67268b;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.details p {
+    color: #776782;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 44px;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #9c4eb7;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+footer {
+    background: #55216e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:1000px) {
+    .services {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:550px) {
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .book {
+        padding: 11px 14px;
+        font-size: 12px;
+    }
+}
