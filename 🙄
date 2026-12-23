@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Beauty N Glow - Services</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f6efff;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #3b075e, #7926a5);
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #e7c5ff;
+}
+
+.book {
+    background: white;
+    color: #64118d;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 35px 15px;
+    background: #ead8fa;
+}
+
+.hero h1 {
+    color: #551078;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #654477;
+    font-size: 16px;
+}
+
+/* SERVICES */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border: 2px solid #e3c5f5;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(80, 20, 110, 0.13);
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: #f5eaff;
+    display: block;
+    padding: 5px;
+}
+
+.details {
+    padding: 16px 10px 5px;
+}
+
+.details h2 {
+    color: #551078;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #800080 !important;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: #3b075e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* MOBILE */
+@media (max-width: 750px) {
+    .services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .services {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌸 Beauty <span>N Glow</span></div>
+    <a href="appointment.php" class="book">Book Appointment</a>
+</header>
+
+<section class="hero">
+    <h1>Our Beauty Services</h1>
+    <p>Feel Beautiful, Look Beautiful, Be Beautiful</p>
+</section>
+
+<div class="container">
+<div class="services">
+
+    <div class="card">
+        <img src="images/facial.jpg" alt="Facial Treatment">
+        <div class="details">
+            <h2>Facial Treatment</h2>
+            <div class="price">₹999</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/bridal.jpg" alt="Bridal Makeup">
+        <div class="details">
+            <h2>Bridal Makeup</h2>
+            <div class="price">₹4999</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/hairspa.jpg" alt="Hair Spa">
+        <div class="details">
+            <h2>Hair Spa</h2>
+            <div class="price">₹799</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/haircut.jpg" alt="Hair Styling">
+        <div class="details">
+            <h2>Hair Styling</h2>
+            <div class="price">₹499</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/manicure.jpg" alt="Manicure">
+        <div class="details">
+            <h2>Manicure</h2>
+            <div class="price">₹399</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/pedicure.jpg" alt="Pedicure">
+        <div class="details">
+            <h2>Pedicure</h2>
+            <div class="price">₹499</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/cleanup.jpg" alt="Skin Cleanup">
+        <div class="details">
+            <h2>Skin Cleanup</h2>
+            <div class="price">₹599</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/waxing.jpg" alt="Waxing">
+        <div class="details">
+            <h2>Waxing</h2>
+            <div class="price">₹299</div>
+        </div>
+    </div>
+
+</div>
+</div>
+
+<footer>
+    <p>© 2026 Beauty N Glow | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
