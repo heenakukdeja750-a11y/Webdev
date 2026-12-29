@@ -1,0 +1,129 @@
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    background: #faf7ff;
+    color: #38234b;
+    position: relative;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.72);
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  header {
+    background: #4b2468;
+    color: #ffffff;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  header h2 {
+    font-size: 26px;
+  }
+
+  nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+  }
+
+  .hero {
+    position: relative;
+    padding: 110px 8%;
+    background: linear-gradient(rgba(38, 16, 58, 0.72), rgba(38, 16, 58, 0.72)),
+                url('images/salon.jpg') center/cover no-repeat;
+    color: #ffffff;
+  }
+
+  .hero h1 {
+    color: #ffffff;
+    font-size: 44px;
+    margin-bottom: 16px;
+  }
+
+  .hero p {
+    color: #f3e8ff;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 620px;
+    margin-bottom: 24px;
+  }
+
+  .btn {
+    display: inline-block;
+    background: #f5d78e;
+    color: #2b1440;
+    font-weight: 600;
+    padding: 13px 26px;
+    border-radius: 30px;
+    text-decoration: none;
+  }
+
+  .why {
+    padding: 55px 7%;
+    text-align: center;
+    background: #f4eafa;
+  }
+
+  .why-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 24px;
+  }
+
+  .feature-card,
+  .why-card {
+    flex: 1 1 240px;
+    max-width: 320px;
+    background: #ffffff;
+    padding: 24px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(75, 36, 104, 0.08);
+  }
+
+  .feature-card h3,
+  .why-card h3 {
+    color: #4b2468;
+    margin-bottom: 10px;
+  }
+
+  .feature-card p,
+  .why-card p {
+    color: #4b5563;
+    line-height: 1.55;
+  }
+
+  .welcome {
+    text-align: center;
+    padding: 55px 20px;
+  }
+
+  .welcome h2 {
+    color: #4b2468;
+    margin-bottom: 12px;
+    font-size: 30px;
+  }
+
+  footer {
+    background: #4b2468;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+  }
+</style>
