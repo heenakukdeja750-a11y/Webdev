@@ -1,0 +1,13 @@
+header a.book {
+    background: transparent;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 0;
+    font-weight: normal;
+    margin-left: 10px;
+}
+
+header a.book:hover {
+    color: #e9c9ff;
+}
