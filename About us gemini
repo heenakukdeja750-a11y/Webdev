@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Beauty N Glow</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #eceaf1;
+      color: #2d1b44;
+    }
+
+    /* Top Banner */
+    .hero {
+      background: linear-gradient(rgba(58, 28, 92, 0.8), rgba(58, 28, 92, 0.8)),
+                  url('images/banner.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    /* About Section */
+    .about-box {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .about-box img {
+      width: 450px;
+      max-width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .about-text h2 {
+      font-size: 30px;
+      margin-bottom: 15px;
+      color: #3b1d5e;
+    }
+
+    .about-text p {
+      line-height: 1.7;
+      margin-bottom: 12px;
+      color: #4a4453;
+    }
+
+    /* Why Choose Us Section */
+    .why-section {
+      max-width: 1150px;
+      margin: 40px auto 60px;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .why-section h2 {
+      font-size: 30px;
+      color: #3b1d5e;
+      margin-bottom: 30px;
+    }
+
+    .features {
+      display: flex;
+      gap: 22px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 24px;
+      width: 340px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      text-align: left;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .icon-circle {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      background: #4b2369;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .icon-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 6px;
+      color: #2d1b44;
+    }
+
+    .card p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      background: #4b2369;
+      color: #fff;
+      text-align: center;
+      padding: 16px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Banner -->
+  <section class="hero">
