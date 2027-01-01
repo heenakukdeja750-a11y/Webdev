@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Beauty N Glow</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", Arial, sans-serif; }
+    body { background: #f2eff7; color: #2b1742; }
+
+    /* Full-width Banner with background photo */
+    .hero {
+      width: 100%;
+      min-height: 220px;
+      background: linear-gradient(rgba(64, 24, 102, 0.78), rgba(64, 24, 102, 0.78)),
+                  url("images/banner.jpg") center/cover no-repeat;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 50px 24px;
+    }
+    .hero h1 { font-size: 44px; margin-bottom: 8px; }
+    .hero p { font-size: 18px; opacity: 0.95; }
+
+    /* Full-width container */
+    .page { width: 100%; padding: 40px 4%; }
+
+    .about {
+      width: 100%;
+      background: #fff;
+      border-radius: 14px;
+      padding: 30px;
+      display: flex;
+      gap: 36px;
+      align-items: center;
+      margin-bottom: 42px;
+    }
+    .about img {
+      width: 440px;
+      max-width: 100%;
+      height: 270px;
+      object-fit: cover;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+    .about h2 { font-size: 32px; color: #4b2369; margin-bottom: 12px; }
+    .about p { font-size: 16px; line-height: 1.7; color: #463f52; margin-bottom: 10px; }
+
+    .title { text-align: center; font-size: 32px; color: #4b2369; margin-bottom: 24px; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      width: 100%;
+    }
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 26px;
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+    .circle {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: #4b2369;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .card h3 { font-size: 20px; margin-bottom: 6px; color: #2b1742; }
+    .card p { font-size: 15px; line-height: 1.5; color: #555; }
+
+    footer {
+      width: 100%;
+      background: #4b2369;
+      color: #fff;
+      text-align: center;
+      padding: 18px;
+      font-size: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>About Our Salon</h1>
+    <p>Beauty, Care &amp; Confidence in Every Detail</p>
+  </header>
+
+  <main class="page">
+    <section class="about">
+      <img src="images/salon.jpg" alt="Beauty N Glow Salon" onerror="this.style.display='none'">
+      <div>
+        <h2>Beauty N Glow</h2>
+        <p>
+          Beauty N Glow is a modern beauty salon dedicated to making every customer feel beautiful and confident.
+          We offer professional beauty services in a comfortable and friendly environment.
+        </p>
+        <p>
+          Our experienced staff provides high-quality beauty treatments including facial, hair spa, bridal makeup,
+          and skin care. We focus on hygiene, genuine quality services, and customer satisfaction.
+        </p>
+      </div>
+    </section>
+
+    <h2 class="title">Why Choose Us?</h2>
+    <section class="cards">
+      <div class="card">
+        <div class="circle">
+          <svg width="28" height="28" fill="#fff" viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.33-8.28C.68 9.36 2.74 5 6.8 5c2.1 0 3.54 1.07 4.2 2.09C11.66 6.07 13.1 5 15.2 5c4.06 0 6.12 4.36 4.13 7.72C19 16.65 12 21 12 21z"/></svg>
+        </div>
+        <div>
+          <h3>Professional Care</h3>
+          <p>We provide beauty services with proper care and attention.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="circle">
+          <svg width="28" height="28" fill="#fff" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.2 21 12 17.77 5.8 21 7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+        </div>
+        <div>
+          <h3>Quality Products</h3>
+          <p>We focus on quality products and a comfortable experience.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="circle">
+          <svg width="28" height="28" fill="#fff" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-2 15l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+        </div>
+        <div>
+          <h3>Customer Satisfaction</h3>
+          <p>Our priority is customer happiness and trusted results.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Beauty N Glow | All Rights Reserved</footer>
+
+</body>
+</html>
